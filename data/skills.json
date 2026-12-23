@@ -1,0 +1,108 @@
+{
+  "groups": [
+    {
+      "name": "Languages",
+      "items": [
+        "Python",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "SQL",
+        "C++",
+        "C#",
+        "pandas"
+      ]
+    },
+    {
+      "name": "Backend & APIs",
+      "items": [
+        "FastAPI",
+        "Django",
+        "Flask",
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "GraphQL",
+        "Microservices",
+        "Asynchronous Programming",
+        "Celery"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Redux Toolkit",
+        "Material UI",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Distributed Systems",
+      "items": [
+        "Apache Kafka",
+        "RabbitMQ",
+        "gRPC",
+        "Event-Driven Architecture",
+        "System Design",
+        "Distributed Systems",
+        "Data Structures and Algorithms",
+        "OOP"
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "items": [
+        "AWS (EKS, ECS, Fargate, Lambda)",
+        "Microsoft Azure",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Databases",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "DynamoDB",
+        "Redis",
+        "Snowflake",
+        "SQL Query Optimization",
+        "ETL Pipelines"
+      ]
+    },
+    {
+      "name": "Generative AI & ML",
+      "items": [
+        "LLMs",
+        "RAG",
+        "LangChain",
+        "OpenAI APIs",
+        "Amazon Bedrock",
+        "Pinecone",
+        "PyTorch",
+        "MLflow"
+      ]
+    },
+    {
+      "name": "Testing & Security",
+      "items": [
+        "Pytest",
+        "Jest",
+        "Playwright",
+        "Selenium",
+        "Postman",
+        "OAuth 2.0",
+        "OpenID Connect (OIDC)",
+        "JWT",
+        "AWS IAM and KMS"
+      ]
+    }
+  ]
+}

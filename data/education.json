@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "institution": "University of Texas at Arlington",
+      "degree": "Master of Science",
+      "field": "Computer Science",
+      "end": "Dec 2025",
+      "location": "USA"
+    },
+    {
+      "institution": "CHARUSAT University",
+      "degree": "B.Tech",
+      "field": "Computer Science",
+      "end": "May 2023",
+      "location": "India"
+    }
+  ]
+}

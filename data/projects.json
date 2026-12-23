@@ -1,0 +1,229 @@
+{
+  "projects": [
+    {
+      "name": "ResumeMatch AI",
+      "category": "AI document tooling",
+      "description": "A truth-first resume tailoring app that edits selected text directly inside an uploaded PDF, so the original layout stays intact. It matches job requirements, reports unsupported ones without inventing experience, and lets the user accept or reject each change.",
+      "highlights": [
+        "Redacts only the original text rectangle and inserts the approved replacement on the same line, preserving embedded fonts where extractable.",
+        "Rejects output that changes page count or dimensions, overflows, or scores below 98 for layout preservation.",
+        "Works without an API key through a deterministic alias-normalization fallback; with a key it makes one validated OpenAI request."
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PyMuPDF",
+        "OpenAI API"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/ResumeMatchAI"
+      },
+      "image": "assets/images/projects/resumematch-ai.svg",
+      "featured": true,
+      "hero": {
+        "src": "assets/images/projects/resumematch-ai-hero.jpg",
+        "alt": "ResumeMatch AI — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "approval-router",
+      "category": "Workflow automation",
+      "description": "A MERN-style application that routes purchase requisitions through a validated delegation-of-authority matrix. Gaps or overlaps between amount bands are load-time errors, and segregation-of-duties rules escalate any step that would break them.",
+      "highlights": [
+        "Converts each requisition to base currency and matches it to exactly one band of a lint-clean matrix.",
+        "Resolves approvers through an org chart and dated delegations, falling back to the manager on a delegation cycle.",
+        "Demo routes 300 requisitions across a seeded 120-person org with 15 delegations."
+      ],
+      "technologies": [
+        "MongoDB",
+        "Express 5",
+        "React 19",
+        "Node.js",
+        "TypeScript"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/approval-router"
+      },
+      "image": "assets/images/projects/approval-router.svg",
+      "hero": {
+        "src": "assets/images/projects/approval-router-hero.jpg",
+        "alt": "approval-router — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "order-router",
+      "category": "Order management",
+      "description": "A full-stack order-routing system for a homewares brand that picks which warehouse or store ships each part of an order. It reserves inventory with conditional increments so concurrent orders never oversell.",
+      "highlights": [
+        "Exact search over 31 origin subsets across three warehouses and two stores, checked against brute-force enumeration.",
+        "Ranks routes by late units, then cost, then package count, so a route that keeps the delivery promise beats a cheaper one that breaks it.",
+        "Per-SKU guarded reservations release and re-route once on a conflict, otherwise backorder."
+      ],
+      "technologies": [
+        "MongoDB",
+        "Express 5",
+        "React 19",
+        "TypeScript",
+        "Vite"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/order-router"
+      },
+      "image": "assets/images/projects/order-router.svg",
+      "hero": {
+        "src": "assets/images/projects/order-router-hero.jpg",
+        "alt": "order-router — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "auction-bidding-app",
+      "category": "Real-time bidding",
+      "description": "A charity silent-auction app on the MERN stack where guests enter a maximum bid and the system bids for them in fixed increments. Bids commit through a version compare-and-set, and the soft close runs on an injected clock.",
+      "highlights": [
+        "Proxy-bidding engine checked against an independent closed-form reference on 10,000 seeded bid sequences.",
+        "Bids arriving under 120 s before closing extend the lot by 120 s; concurrent bids retry up to 5 times on version conflict.",
+        "Polling clients use ETags and a settlement endpoint reports per-paddle totals and unsold lots."
+      ],
+      "technologies": [
+        "MongoDB",
+        "Express 5",
+        "React 19",
+        "Node.js",
+        "TypeScript",
+        "Vitest"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/auction-bidding-app"
+      },
+      "image": "assets/images/projects/auction-bidding-app.svg",
+      "hero": {
+        "src": "assets/images/projects/auction-bidding-app-hero.jpg",
+        "alt": "auction-bidding-app — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "kitchen-display-system",
+      "category": "Restaurant operations",
+      "description": "A kitchen display system that does not show every dish the moment a ticket is sent. When a course is fired it finds the earliest ready time the whole course can share and tells each station when to start.",
+      "highlights": [
+        "Places each dish's steps backward from the shared ready time on per-station capacity timelines, searching on a 15 s grid.",
+        "Tries every dish order for courses of up to six dishes and commits by compare-and-set on the service document version.",
+        "Pass and station screens handle bump, remake and 86 events, backed by an independent sweep-line audit in the tests."
+      ],
+      "technologies": [
+        "MongoDB",
+        "Express 5",
+        "React 19",
+        "TypeScript",
+        "Vite"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/kitchen-display-system"
+      },
+      "image": "assets/images/projects/kitchen-display-system.svg",
+      "hero": {
+        "src": "assets/images/projects/kitchen-display-system-hero.jpg",
+        "alt": "kitchen-display-system — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "record-migrator",
+      "category": "Data migration",
+      "description": "A lazy, resumable schema migration for a MongoDB collection of veterinary patient records that exists in four document shapes. A chain of pure upcasting steps converts any document on read, and a background migrator rewrites the collection in checkpointed batches.",
+      "highlights": [
+        "Every write carries a _rev precondition, so a live edit or a newer-version record is never overwritten.",
+        "Unparseable values become migration notes instead of being dropped.",
+        "Demo migrates 1,200 seeded patients with a simulated crash and resumes from its checkpoint."
+      ],
+      "technologies": [
+        "TypeScript",
+        "Express 5",
+        "React 19",
+        "MongoDB",
+        "zod"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/record-migrator"
+      },
+      "image": "assets/images/projects/record-migrator.svg",
+      "hero": {
+        "src": "assets/images/projects/record-migrator-hero.jpg",
+        "alt": "record-migrator — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "grade-dropper",
+      "category": "Education tools",
+      "description": "A course gradebook that drops the scores that maximise each student's category grade instead of the lowest percentages. The drop is solved exactly with Dinkelbach's method on BigInt rationals and checked against brute force.",
+      "highlights": [
+        "In the README example, dropping the lowest percentage gives 46.67% while the optimal drop gives 70.00%, a 23.33-point gap.",
+        "Late penalties, excused work and half-graded categories follow fixed rules, and the course grade is rounded once, half-up.",
+        "What-if endpoint finds the minimum points needed for a target letter, or reports it unreachable."
+      ],
+      "technologies": [
+        "MongoDB",
+        "Express 5",
+        "React 19",
+        "TypeScript",
+        "BigInt"
+      ],
+      "links": {
+        "source": "https://github.com/sphacker007/grade-dropper"
+      },
+      "image": "assets/images/projects/grade-dropper.svg",
+      "hero": {
+        "src": "assets/images/projects/grade-dropper-hero.jpg",
+        "alt": "grade-dropper — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "Inventory Management System with Predictive Analytics",
+      "category": "Full-stack analytics",
+      "description": "A real-time predictive reporting module that surfaces current stock levels and helps users decide what to replenish.",
+      "highlights": [
+        "Cut inventory reporting turnaround by 25% by optimizing Django queries and the MongoDB workflows that retrieve and aggregate inventory data."
+      ],
+      "technologies": [
+        "Python",
+        "Django",
+        "React.js",
+        "MongoDB"
+      ],
+      "hero": {
+        "src": "assets/images/projects/inventory-management-system-hero.jpg",
+        "alt": "Inventory Management System with Predictive Analytics — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "UniMatch",
+      "category": "Search application",
+      "description": "A university search tool that lets students compare schools by location, tuition fees and available academic programs.",
+      "highlights": [
+        "Uses NLP keyword matching to improve search relevance.",
+        "Exposes university records in MongoDB through REST APIs."
+      ],
+      "technologies": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "NLP"
+      ],
+      "hero": {
+        "src": "assets/images/projects/unimatch-hero.jpg",
+        "alt": "UniMatch — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

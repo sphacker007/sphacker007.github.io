@@ -1,0 +1,64 @@
+{
+  "roles": [
+    {
+      "company": "Citigroup, USA",
+      "logo": "assets/images/logos/citigroup.svg",
+      "title": "Full Stack Developer",
+      "start": "Jan 2026",
+      "end": "Present",
+      "location": "USA",
+      "description": "Full-stack development for payment and risk workflows in banking, covering APIs, ML-backed analytics and cloud deployments.",
+      "highlights": [
+        "Developed Python and FastAPI services and React and TypeScript interfaces on AWS for secure processing of 15,000+ banking transactions daily across payment and risk workflows.",
+        "Built RESTful APIs and RAG pipelines with LangChain and Pinecone, reducing financial analysts' time spent on research by 40%.",
+        "Integrated machine learning models and MLflow pipelines into forecasting and risk analytics applications, improving forecasting accuracy from 82% to 96%.",
+        "Introduced event-driven payment monitoring with Apache Kafka and asynchronous microservices, reducing transaction processing latency by 35% and manual review effort by 45%.",
+        "Optimized GraphQL microservices and Redis caching for liquidity monitoring and credit-risk analytics, and added Pytest and Jest unit and integration tests.",
+        "Hardened CI/CD and AWS deployments with GitHub Actions, Docker, Kubernetes and Terraform, and monitored releases with CloudWatch, contributing to 25% fewer production incidents."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "AWS",
+        "LangChain",
+        "Pinecone",
+        "Apache Kafka",
+        "GraphQL",
+        "Redis",
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "company": "Mphasis, India",
+      "logo": "assets/images/logos/mphasis.svg",
+      "title": "Python Developer",
+      "start": "May 2021",
+      "end": "Jul 2023",
+      "location": "India",
+      "description": "Backend development for lending and payments services, with a focus on data pipelines, reconciliation and secure APIs.",
+      "highlights": [
+        "Developed Python services with PostgreSQL, MongoDB and Azure that processed 500,000+ monthly transactions with 99.8% accuracy.",
+        "Automated reconciliation with SQL query optimization and event-driven validation, improving reconciliation accuracy from 84% to 97%.",
+        "Secured RESTful APIs for customer onboarding with OAuth 2.0 and JWT authentication, shortening onboarding time by 34%.",
+        "Engineered Python, pandas and Kafka data pipelines to transform transaction records and track settlements, improving exception detection speed by 45%.",
+        "Reduced loan processing time by 38% with Redis caching and database performance tuning in backend lending services.",
+        "Diagnosed production issues in lending and payments through debugging and root cause analysis, contributing to 27% faster incident resolution."
+      ],
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "MongoDB",
+        "Azure",
+        "SQL",
+        "OAuth 2.0",
+        "JWT",
+        "pandas",
+        "Apache Kafka",
+        "Redis"
+      ]
+    }
+  ]
+}

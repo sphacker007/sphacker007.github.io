@@ -1,0 +1,33 @@
+{
+  "paragraphs": [
+    "I build full-stack applications and cloud services for financial services, from Python and FastAPI backends to React and TypeScript interfaces running on AWS.",
+    "At Citigroup I work on payment and risk workflows that process 15,000+ banking transactions a day. My work there includes RAG pipelines with LangChain and Pinecone that cut analysts' research time by 40%, and Kafka-based payment monitoring that reduced transaction latency by 35%.",
+    "Earlier, at Mphasis, I built Python services handling 500,000+ monthly transactions at 99.8% accuracy, and secured onboarding APIs with OAuth 2.0 and JWT."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Full-stack apps and secure APIs"
+    },
+    {
+      "label": "Current role",
+      "value": "Full Stack Developer, Citigroup"
+    },
+    {
+      "label": "Base",
+      "value": "Dallas, TX"
+    },
+    {
+      "label": "Experience",
+      "value": "3+ years"
+    },
+    {
+      "label": "Degree",
+      "value": "MS Computer Science, UT Arlington"
+    },
+    {
+      "label": "Certification",
+      "value": "Machine Learning (Andrew Ng)"
+    }
+  ]
+}

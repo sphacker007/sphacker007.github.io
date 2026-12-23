@@ -1,0 +1,48 @@
+{
+  "name": "Krutik Patel",
+  "title": "Full Stack Software Engineer",
+  "summary": "Software engineer with 3+ years of experience building full-stack applications and cloud services in financial services. I build Python and FastAPI backends and React and TypeScript frontends on AWS, with a focus on secure APIs and production performance.",
+  "location": "Dallas, TX",
+  "readouts": [
+    {
+      "value": "15,000+",
+      "label": "banking transactions processed daily"
+    },
+    {
+      "value": "40%",
+      "label": "less analyst research time with RAG"
+    },
+    {
+      "value": "500,000+",
+      "label": "monthly transactions served at Mphasis"
+    },
+    {
+      "value": "35%",
+      "label": "lower transaction processing latency"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/krutik-patel-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/sphacker007",
+    "linkedin": "https://www.linkedin.com/in/krutik-d-patel/",
+    "website": "https://krutik-patel-portfolio.vercel.app/",
+    "email": "pkrutik816@gmail.com",
+    "phone": "+1 (682) 304-0099"
+  }
+}
